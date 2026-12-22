@@ -1,0 +1,189 @@
+{
+  "suppliers": [
+    {
+      "name": "Rohana Kodithuwakku",
+      "phone": "070 195 9304"
+    },
+    {
+      "name": "Sandun Rohanadeera",
+      "phone": "071 225 4242"
+    },
+    {
+      "name": "Wijenayaka supplies",
+      "phone": "077 562 0582"
+    },
+    {
+      "name": "Pettha Essence",
+      "phone": "077 738 4386"
+    },
+    {
+      "name": "Mango Ushan",
+      "phone": "072 608 0965"
+    },
+    {
+      "name": "Topsi Cola",
+      "phone": "077 200 3602"
+    },
+    {
+      "name": "Besty Kal Kiri",
+      "phone": ""
+    }
+  ],
+  "purchases": [
+    {
+      "id": 1797657997225,
+      "date": "2026-12-13",
+      "supplier": "Sandun Rohanadeera",
+      "kind": "නිමි භාණ්ඩ",
+      "item": "Watappan",
+      "qty": 160,
+      "unit": "කෑලි",
+      "price": 75,
+      "total": 12000,
+      "paid": 15000,
+      "method": "මිශ්‍ර ගෙවීම",
+      "note": "",
+      "payments": []
+    },
+    {
+      "id": 1797658060773,
+      "date": "2026-12-19",
+      "supplier": "Sandun Rohanadeera",
+      "kind": "නිමි භාණ්ඩ",
+      "item": "Butter biscuit",
+      "qty": 126,
+      "unit": "පැකට්",
+      "price": 68.7,
+      "total": 8656.2,
+      "paid": 0,
+      "method": "මිශ්‍ර ගෙවීම",
+      "note": "",
+      "payments": []
+    },
+    {
+      "id": 1797658113812,
+      "date": "2026-12-13",
+      "supplier": "Sandun Rohanadeera",
+      "kind": "නිමි භාණ්ඩ",
+      "item": "Baby Rusk",
+      "qty": 67,
+      "unit": "පැකට්",
+      "price": 100,
+      "total": 6700,
+      "paid": 0,
+      "method": "මිශ්‍ර ගෙවීම",
+      "note": "",
+      "payments": []
+    },
+    {
+      "id": 1797658362748,
+      "date": "2026-12-19",
+      "supplier": "Sandun Rohanadeera",
+      "kind": "නිමි භාණ්ඩ",
+      "item": "Jubili",
+      "qty": 87,
+      "unit": "පැකට්",
+      "price": 72.05,
+      "total": 6268.35,
+      "paid": 0,
+      "method": "අත්පිට මුදල්",
+      "note": "",
+      "payments": []
+    },
+    {
+      "id": 1797659061415,
+      "date": "2026-12-12",
+      "supplier": "Rohana Kodithuwakku",
+      "kind": "නිෂ්පාදන අමුද්‍රව්‍ය",
+      "item": "Aloe vera",
+      "qty": 60,
+      "unit": "Kg",
+      "price": 250,
+      "total": 15000,
+      "paid": 18000,
+      "method": "අත්පිට මුදල්",
+      "note": "",
+      "payments": [
+        {
+          "date": "2026-12-19",
+          "amount": 15000,
+          "method": "Bank Diposit"
+        },
+        {
+          "date": "2026-12-20",
+          "amount": 3000,
+          "method": "අතට මුදල්",
+          "chequeDate": "",
+          "chequeNo": ""
+        }
+      ]
+    },
+    {
+      "id": 1797659675727,
+      "date": "2026-12-04",
+      "supplier": "Mango Ushan",
+      "kind": "නිෂ්පාදන අමුද්‍රව්‍ය",
+      "item": "Mango pulp",
+      "qty": 96,
+      "unit": "Kg",
+      "price": 300,
+      "total": 28800,
+      "paid": 10000,
+      "method": "මිශ්‍ර ගෙවීම",
+      "note": "",
+      "payments": []
+    },
+    {
+      "id": 1797660091454,
+      "date": "2026-12-19",
+      "supplier": "Sandun Rohanadeera",
+      "kind": "නිමි භාණ්ඩ",
+      "item": "Gas Cylinder",
+      "qty": 3,
+      "unit": "බෝතල්",
+      "price": 4650,
+      "total": 13950,
+      "paid": 16750,
+      "method": "අත්පිට මුදල්",
+      "note": "",
+      "payments": [
+        {
+          "date": "2026-12-04",
+          "amount": 16750,
+          "method": "අතට මුදල්"
+        }
+      ]
+    },
+    {
+      "id": 1797696759535,
+      "date": "2026-12-19",
+      "supplier": "Besty Kal Kiri",
+      "kind": "නිමි භාණ්ඩ",
+      "item": "Kal kiri",
+      "qty": 2520,
+      "unit": "බෝතල්",
+      "price": 118,
+      "total": 297360,
+      "paid": 0,
+      "method": "මිශ්‍ර ගෙවීම",
+      "note": "",
+      "payments": []
+    },
+    {
+      "id": 1797770687601,
+      "date": "2026-11-20",
+      "supplier": "Sandun Rohanadeera",
+      "kind": "නිමි භාණ්ඩ",
+      "item": "Invoice billl",
+      "qty": 1,
+      "unit": "වෙනත්",
+      "price": 34817,
+      "total": 34817,
+      "paid": 0,
+      "method": "ණයට",
+      "chequeDate": "",
+      "note": "",
+      "payments": []
+    }
+  ]
+}
